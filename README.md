@@ -1,6 +1,6 @@
 # Al-powered-study-planner
 final project  for the building Al course
-# Summary
+## Summary
 
 This project demonstrates how artificial intelligence can help students plan their study time more effectively. By using user-defined goals, deadlines, and available time, the system creates a personalized and adaptable study schedule that helps reduce stress and improve productivity.
 
