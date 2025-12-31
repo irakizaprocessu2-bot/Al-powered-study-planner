@@ -1,4 +1,4 @@
-# Al-powered-study-planner
+# AL-powered-study-planner
 final project  for the building Al course
 ## Summary
 
